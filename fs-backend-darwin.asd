@@ -1,7 +1,7 @@
 (defsystem "fs-backend-darwin"
   :version "0.2.0"
   :description "macOS FSEvents change journals (:fsevents) and APFS clones (:clonefile) for cl-stack-pathlib"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ((:version "cl-stack-pathlib" "0.10.0") "cffi" "bordeaux-threads" "uiop")
   :serial t
