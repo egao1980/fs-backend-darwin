@@ -16,7 +16,7 @@
 
 (defsystem "fs-backend-darwin/tests"
   :depends-on ("fs-backend-darwin" "cl-stack-pathlib/journal-suite" "cl-stack-pathlib/clone-suite"
-               "cffi" "bordeaux-threads" (:feature :sbcl "sb-posix") "rove")
+               "cffi" "bordeaux-threads" (:feature :sbcl "sb-posix") (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2"))
   :pathname "tests"
   :serial t
   :components ((:file "package")
